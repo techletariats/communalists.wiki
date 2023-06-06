@@ -33,7 +33,7 @@ interface AccountInterface {
 }
 ```
 
-## Organizations
+## Organizations Interface
 
 ```ts
 interface OrganizationInterface {
@@ -50,7 +50,7 @@ interface OrganizationInterface {
 }
 ```
 
-## Requests
+## Requests Interface
 
 ```ts
 interface RequestAidInterface {
@@ -71,7 +71,7 @@ interface RequestAidInterface {
 }
 ```
 
-## Threads
+## Threads Interface
 
 ```ts
 interface ThreadInterface {
