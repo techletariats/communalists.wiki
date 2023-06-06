@@ -1,7 +1,5 @@
 This documentation provides an in-depth overview of the data structure and relationships within our Firebase databases. This comprehensive guide elucidates the purpose, structure, and relationships of the data, empowering developers to leverage this information when building applications, implementing data queries, and performing database operations. With a clear understanding of the Firebase database schema, developers can confidently navigate and manipulate the data to enhance the functionality, efficiency, and reliability of their features. 
 
-## Firebase Database Overview
-
 Our Firebase database is structured using a combination of Firestore and Realtime Database components.
 
 ```ts
