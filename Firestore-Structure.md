@@ -14,7 +14,7 @@ Firestore serves as the dynamic foundation for your platform, facilitating seaml
 
             // collection
             action_threads: {
-                thread_id: { ...thread },
+                action_id: { ...thread },
             },
 
             // collection
@@ -24,7 +24,7 @@ Firestore serves as the dynamic foundation for your platform, facilitating seaml
 
             // collection
             request_threads: {
-                thread_id: { ...thread },
+                request_id: { ...thread },
             },
 
             // map
