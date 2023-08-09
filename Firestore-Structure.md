@@ -5,6 +5,19 @@ Firestore serves as the dynamic foundation for your platform, facilitating seaml
 * Actions
 * Threads
 
+```ts
+{
+    organizations: {
+        organization123: {
+            actions: {},
+            requests: {},
+            members: {},
+            ...rest
+        }
+    }
+}
+```
+
 ## Organizations
 
 The cornerstone of the database, the Organizations collection stores comprehensive information about each organization on the platform. This includes essential details such as the organization's name, member information, its purpose as described in the "about" section, the date it joined the platform, and a link to its official website. By centralizing these attributes, organizations can effectively showcase their identity and connect with their community.
