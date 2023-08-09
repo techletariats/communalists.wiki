@@ -1,19 +1,33 @@
 Firestore serves as the dynamic foundation for your platform, facilitating seamless communication, collaboration, and organization management within various organizations. Through a well-structured collection of data, the database empowers users to create, engage, and manage their organizations efficiently. Here's an overview of the key collections and their significance.
 
-* Organizations
-* Requests
-* Actions
-* Threads
-
 ```ts
 {
     organizations: {
-        organization123: {
-            actions: {},
-            requests: {},
-            members: {},
-            threads: {},
-            ...rest
+
+        // collection
+        organization_id: {
+
+            // collection
+            actions: {
+                action_id: { ...action },
+            },
+
+            // collection
+            requests: {
+                request_id: { ...request },
+            },
+
+            // map
+            members: {
+                user_uid: { ...member },
+            },
+
+            // collection
+            threads: {
+                thread_id: { ...thread },
+            },
+
+            ...organization,
         }
     }
 }
