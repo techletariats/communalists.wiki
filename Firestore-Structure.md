@@ -13,18 +13,23 @@ Firestore serves as the dynamic foundation for your platform, facilitating seaml
             },
 
             // collection
+            action_threads: {
+                thread_id: { ...thread },
+            },
+
+            // collection
             requests: {
                 request_id: { ...request },
+            },
+
+            // collection
+            request_threads: {
+                thread_id: { ...thread },
             },
 
             // map
             members: {
                 user_uid: { ...member },
-            },
-
-            // collection
-            threads: {
-                thread_id: { ...thread },
             },
 
             ...organization,
