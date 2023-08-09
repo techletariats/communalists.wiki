@@ -12,6 +12,7 @@ Firestore serves as the dynamic foundation for your platform, facilitating seaml
             actions: {},
             requests: {},
             members: {},
+            threads: {},
             ...rest
         }
     }
